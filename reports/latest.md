@@ -1,13 +1,13 @@
-# 📊 SEO Competitor Intelligence — Week of 2026-11-25
+# 📊 SEO Competitor Intelligence — Week of 2026-11-28
 
-### 🆕 Yoast
+### ✅ Yoast: No new strategic updates
 
-1. **The November 2026 SEO Update by Yoast recap**
-   - 📝 <p>Carolyn Shelby and Alex Moss had plenty to get through in the November edition of the SEO Update 
+### 🆕 Rank Math
+
+1. **The SEO and GEO Checklist (What Your Site Might Be Missing)**
+   - 📝 <p><img src="https://rankmath.com/wp-content/uploads/2026/11/The-2027-SEO-GEO-Checklist-What-Your-Si
    - 🎯 Impact: **LOW**
-   - 💡 Action: Review: https://yoast.com/the-november-2026-seo-update-by-yoast-recap/
-
-### ✅ Rank Math: No new strategic updates
+   - 💡 Action: Review: https://rankmath.com/blog/the-seo-and-geo-checklist/
 
 ### ✅ SEO Framework: No new strategic updates
 
