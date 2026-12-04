@@ -1,6 +1,12 @@
 {
   "Yoast": [
     {
+      "title": "New: Better alt text from your first draft in Google Docs, and Yoast AI behind your firewall",
+      "link": "https://yoast.com/release-2026-12-02/",
+      "published": "Wed, 02 Dec 2026 07:08:34 +0000",
+      "summary": "<p>The five image alt text assessments we added to WordPress earlier this month are now in the Yoast SEO Google Docs add-on. That means you can spot alt text that needs work while you draft, long befo"
+    },
+    {
       "title": "The November 2026 SEO Update by Yoast recap",
       "link": "https://yoast.com/the-november-2026-seo-update-by-yoast-recap/",
       "published": "Wed, 25 Nov 2026 14:14:01 +0000",
@@ -23,18 +29,18 @@
       "link": "https://yoast.com/release-2026-11-17/",
       "published": "Wed, 18 Nov 2026 07:50:35 +0000",
       "summary": "<p>The seasonal rush is almost here. Before your busiest weeks, it&#8217;s worth making sure your site works for every visitor and for every tool you use to run it. That&#8217;s the idea behind this Y"
-    },
-    {
-      "title": "Foodblogger podcast: How to stay discoverable as search evolves with Carolyn Shelby",
-      "link": "https://yoast.com/podcast/foodblogger-podcast-how-to-stay-discoverable-as-search-evolves-with-carolyn-shelby/",
-      "published": "Fri, 13 Nov 2026 09:37:39 +0000",
-      "summary": "<p>Carolyn Shelby shares SEO tips for staying visible across AI-powered search platforms.</p>\n<p>The post <a href=\"https://yoast.com/podcast/foodblogger-podcast-how-to-stay-discoverable-as-search-evol"
     }
   ],
   "Rank Math": [
     {
+      "title": "GEO: A Comprehensive Guide to Generative Engine Optimization",
+      "link": "https://rankmath.com/blog/geo-a-comprehensive-guide/",
+      "published": "Thu, 03 Dec 2026 07:11:43 +0000",
+      "summary": "<p><img src=\"https://rankmath.com/wp-content/uploads/2026/12/GEO-A-Comprehensive-Guide.png\" style=\"display: block; margin: 1em auto;\" /></p>\n<p>Let me start with something you may have already noticed"
+    },
+    {
       "title": "The SEO and GEO Checklist (What Your Site Might Be Missing)",
-      "link": "https://rankmath.com/blog/the-seo-and-geo-checklist/",
+      "link": "https://rankmath.com/blog/seo-and-geo-checklist/",
       "published": "Thu, 26 Nov 2026 05:17:28 +0000",
       "summary": "<p><img src=\"https://rankmath.com/wp-content/uploads/2026/11/The-2027-SEO-GEO-Checklist-What-Your-Site-Might-Be-Missing.png\" style=\"display: block; margin: 1em auto;\" /></p>\n<p>You&#8217;ve been publi"
     },
@@ -55,12 +61,6 @@
       "link": "https://rankmath.com/blog/framework-for-ai-visibility/",
       "published": "Tue, 27 Oct 2026 05:17:36 +0000",
       "summary": "<p><img src=\"https://rankmath.com/wp-content/uploads/2026/10/The-3-Phase-Framework-for-AI-Visibility-1.png\" style=\"display: block; margin: 1em auto;\" /></p>\n<p>Your website is live, your pages are opt"
-    },
-    {
-      "title": "Free vs Paid WordPress Plugins: Which Should You  Choose?",
-      "link": "https://rankmath.com/blog/free-vs-paid-wordpress-plugins/",
-      "published": "Mon, 28 Sep 2026 07:13:30 +0000",
-      "summary": "<p><img src=\"https://rankmath.com/wp-content/uploads/2026/09/Free-vs-Paid-WordPress-Plugins-Which-Should-You-Choose.png\" style=\"display: block; margin: 1em auto;\" /></p>\n<p>WordPress plugins make it e"
     }
   ],
   "SEO Framework": [
