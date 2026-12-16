@@ -1,6 +1,12 @@
 {
   "Yoast": [
     {
+      "title": "The SEO Update by Yoast \u2013 January 2027",
+      "link": "https://yoast.com/podcast/the-seo-update-by-yoast-january-2027/",
+      "published": "Tue, 15 Dec 2026 15:56:32 +0000",
+      "summary": "<p>Join Carolyn Shelby and Alex Moss for the latest SEO insights that matter.</p>\n<p>The post <a href=\"https://yoast.com/podcast/the-seo-update-by-yoast-january-2027/\">The SEO Update by Yoast \u2013 Januar"
+    },
+    {
       "title": "SEOcharity: Yoast SEO + Claude Code \u2013 WordPress Abilities with Alex Moss",
       "link": "https://yoast.com/podcast/seocharity-yoast-seo-claude-code-wordpress-abilities-with-alex-moss/",
       "published": "Tue, 08 Dec 2026 12:10:42 +0000",
@@ -23,12 +29,6 @@
       "link": "https://yoast.com/the-november-2026-seo-update-by-yoast-recap/",
       "published": "Wed, 25 Nov 2026 14:14:01 +0000",
       "summary": "<p>Carolyn Shelby and Alex Moss had plenty to get through in the November edition of the SEO Update by Yoast. AI companies finally agreed on something, security patches are arriving faster than ever, "
-    },
-    {
-      "title": "The SEO Update by Yoast \u2013 December 2026",
-      "link": "https://yoast.com/podcast/the-seo-update-by-yoast-december-2026/",
-      "published": "Thu, 19 Nov 2026 10:54:02 +0000",
-      "summary": "<p>Join Carolyn Shelby and Alex Moss for the latest SEO insights that matter.</p>\n<p>The post <a href=\"https://yoast.com/podcast/the-seo-update-by-yoast-december-2026/\">The SEO Update by Yoast \u2013 Decem"
     }
   ],
   "Rank Math": [
@@ -40,7 +40,7 @@
     },
     {
       "title": "GEO: A Comprehensive Guide to Generative Engine Optimization",
-      "link": "https://rankmath.com/blog/geo-a-comprehensive-guide/",
+      "link": "https://rankmath.com/blog/geo-comprehensive-guide/",
       "published": "Thu, 03 Dec 2026 07:11:43 +0000",
       "summary": "<p><img src=\"https://rankmath.com/wp-content/uploads/2026/12/GEO-A-Comprehensive-Guide.png\" style=\"display: block; margin: 1em auto;\" /></p>\n<p>Let me start with something you may have already noticed"
     },
