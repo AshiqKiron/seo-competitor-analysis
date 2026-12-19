@@ -1,19 +1,13 @@
-# 📊 SEO Competitor Intelligence — Week of 2026-12-16
+# 📊 SEO Competitor Intelligence — Week of 2026-12-19
 
 ### 🆕 Yoast
 
-1. **The SEO Update by Yoast – January 2027**
-   - 📝 <p>Join Carolyn Shelby and Alex Moss for the latest SEO insights that matter.</p>
-<p>The post <a hre
+1. **The December 2026 SEO Update by Yoast recap**
+   - 📝 <p>For the last show of the year, Carolyn Shelby and Alex Moss looked back at 2026 before getting in
    - 🎯 Impact: **LOW**
-   - 💡 Action: Review: https://yoast.com/podcast/the-seo-update-by-yoast-january-2027/
+   - 💡 Action: Review: https://yoast.com/the-december-2026-seo-update-by-yoast-recap/
 
-### 🆕 Rank Math
-
-1. **GEO: A Comprehensive Guide to Generative Engine Optimization**
-   - 📝 <p><img src="https://rankmath.com/wp-content/uploads/2026/12/GEO-A-Comprehensive-Guide.png" style="d
-   - 🎯 Impact: **LOW**
-   - 💡 Action: Review: https://rankmath.com/blog/geo-comprehensive-guide/
+### ✅ Rank Math: No new strategic updates
 
 ### ✅ SEO Framework: No new strategic updates
 
