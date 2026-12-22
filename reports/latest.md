@@ -1,13 +1,13 @@
-# 📊 SEO Competitor Intelligence — Week of 2026-12-19
+# 📊 SEO Competitor Intelligence — Week of 2026-12-22
 
-### 🆕 Yoast
+### ✅ Yoast: No new strategic updates
 
-1. **The December 2026 SEO Update by Yoast recap**
-   - 📝 <p>For the last show of the year, Carolyn Shelby and Alex Moss looked back at 2026 before getting in
+### 🆕 Rank Math
+
+1. **How to Analyze Competitor Mentions in AI Search Results**
+   - 📝 <p><img src="https://rankmath.com/wp-content/uploads/2026/12/How-to-Analyze-Your-Competitor-Mentions
    - 🎯 Impact: **LOW**
-   - 💡 Action: Review: https://yoast.com/the-december-2026-seo-update-by-yoast-recap/
-
-### ✅ Rank Math: No new strategic updates
+   - 💡 Action: Review: https://rankmath.com/blog/analyze-competitor-mentions-in-ai-search-results/
 
 ### ✅ SEO Framework: No new strategic updates
 
