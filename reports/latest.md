@@ -1,4 +1,4 @@
-# 📊 SEO Competitor Intelligence — Week of 2026-12-25
+# 📊 SEO Competitor Intelligence — Week of 2026-12-28
 
 ### ✅ Yoast: No new strategic updates
 
